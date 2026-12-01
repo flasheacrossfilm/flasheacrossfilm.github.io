@@ -39,6 +39,7 @@
   카드마다 `shot-tag`(분야), `shot-count`(스틸 장수 배지), `chip`(역할)을 바꾸면 되고,
   외부 링크는 `.card-links` 안에 `.card-link` 로 달면 카드 갤러리 대신 그 주소로 새 창이 열립니다.
 - **이력 항목**: `#history` 안 `.timeline` 의 `<li>` 를 복사해 연도를 바꿉니다.
+- **자격증**: `#gear` 의 `.gear-list` 맨 아래 `자격증` 패널에서 `.spec-list` 의 `<li>`(이름 · 구분)를 고칩니다.
 - **연락처**: `#contact` 의 `href`(`mailto:`, 인스타그램 주소)와 `data-copy` 값을 함께 바꿔 주세요.
 
 ## 썸네일 · 갤러리
