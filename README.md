@@ -11,6 +11,9 @@
 | `styles.css` | 올리브 그린 다크 테마의 에디토리얼 스타일과 반응형 레이아웃 |
 | `script.js` | 스크롤 위치 표시, 복사 버튼 토스트, 등장 애니메이션 |
 
+프로필 사진은 `assets/profile-yeojin.jpg`(640×640, 흑백 현장 사진)를 히어로 왼쪽의 원형 프레임(120px, 모바일 88px)에 넣었습니다.
+원형은 `styles.css` 의 `.avatar` 규칙(`border-radius: 50%`, `object-fit: cover`, 올리브 테두리)이 담당합니다.
+
 ## 로컬에서 보기
 
 `index.html`을 브라우저로 열면 바로 보입니다. 폰트는 Pretendard(CDN)를 불러오고,
@@ -40,7 +43,7 @@
 
 작업물 썸네일 이미지는 `assets/works/` 폴더에 있고, 모든 카드가 실제 썸네일과 라이트박스 갤러리를 갖습니다.
 《해마》(`haema-still-1.jpg`, `haema-still-2.jpg`, `haema-poster.jpg`),
-《즐거운 나의》(`joyful-mine-1.jpg`~`5.jpg`, 메인 썸네일은 `joyful-mine-2.jpg`),
+《즐거운 나의》(`joyful-mine-1.jpg`~`5.jpg`, 메인 썸네일은 `joyful-mine-3.jpg` — 새벽 갯벌길),
 《우리의 이름》(`our-name-still-1.jpg`, `our-name-still-2.jpg`, `our-name-poster.jpg`),
 서사임당 라이브 커머스(`seosaimdang-1.jpg`~`3.jpg`, 메인 썸네일은 `seosaimdang-2.jpg`),
 스튜디오 포토(`studio-photo-1.jpg`~`3.jpg`)처럼 카드 썸네일을 누르면 라이트박스 갤러리가 열립니다.

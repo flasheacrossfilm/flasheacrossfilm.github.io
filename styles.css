@@ -243,6 +243,36 @@ img, svg { display: block; max-width: 100%; }
   color: var(--accent-strong);
 }
 
+/* circular profile portrait beside the name */
+.hero-profile {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.hero-ident { min-width: 0; }
+
+.avatar {
+  flex: none;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid rgba(163, 188, 120, 0.35);
+  background: var(--bg-raise);
+  box-shadow:
+    0 0 0 5px rgba(163, 188, 120, 0.045),
+    0 14px 34px rgba(0, 0, 0, 0.5);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: contrast(1.03) brightness(1.03);
+}
+
 .hero-title {
   margin-top: 18px;
   font-size: clamp(56px, 8.6vw, 96px);
@@ -1118,7 +1148,15 @@ html.no-scroll body { overflow: hidden; }
   .site-nav a { padding: 6px 9px; font-size: 12px; }
 
   .hero { padding-top: 56px; }
-  .hero-title { margin-top: 12px; }
+  .hero-profile { gap: 18px; }
+  .avatar {
+    width: 88px;
+    height: 88px;
+    box-shadow:
+      0 0 0 4px rgba(163, 188, 120, 0.045),
+      0 10px 24px rgba(0, 0, 0, 0.45);
+  }
+  .hero-title { margin-top: 10px; }
   .hero-lead { margin-top: 20px; font-size: 15.5px; line-height: 1.78; }
   .hero-actions { margin-top: 28px; gap: 10px; }
   .btn-primary { padding: 11px 20px; font-size: 14px; }

@@ -212,19 +212,19 @@
       sub: "2026.07 · 단편영화 · 스틸 5장",
       items: [
         {
+          src: "assets/works/joyful-mine-3.jpg",
+          alt: "《즐거운 나의》 스틸 — 새벽빛이 내려앉은 갯벌길에 홀로 서 있는 인물",
+          caption: "스틸 1 · 새벽 갯벌길"
+        },
+        {
           src: "assets/works/joyful-mine-2.jpg",
           alt: "《즐거운 나의》 스틸 — 따뜻한 빛이 드는 나무 창호 옆에서 옆얼굴을 보이는 인물",
-          caption: "스틸 1 · 창가의 옆얼굴"
+          caption: "스틸 2 · 창가의 옆얼굴"
         },
         {
           src: "assets/works/joyful-mine-1.jpg",
           alt: "《즐거운 나의》 스틸 — 차 안에서 창밖의 물빛을 바라보는 인물",
-          caption: "스틸 2 · 차 안, 창밖의 물빛"
-        },
-        {
-          src: "assets/works/joyful-mine-3.jpg",
-          alt: "《즐거운 나의》 스틸 — 새벽빛이 내려앉은 갯벌길에 홀로 서 있는 인물",
-          caption: "스틸 3 · 새벽 갯벌길"
+          caption: "스틸 3 · 차 안, 창밖의 물빛"
         },
         {
           src: "assets/works/joyful-mine-4.jpg",
