@@ -187,27 +187,17 @@
       ]
     },
     heeyoung: {
-      label: "희영 〈레즈비언 인터뷰 ep.2〉 토크 콘텐츠",
-      sub: "2026.08 · 유튜브 토크콘텐츠 · 스틸 4장",
+      label: "희영 인터뷰 토크 콘텐츠",
+      sub: "2026.08 · 유튜브 토크콘텐츠 · 스틸 2장",
       items: [
         {
-          src: "assets/works/heeyoung-talk-1.jpg",
-          alt: "희영 〈레즈비언 인터뷰 ep.2〉 토크 콘텐츠 현장 — 소파에 나란히 앉아 피자를 먹으며 이야기를 나누는 규진·나라·희영",
-          caption: ""
-        },
-        {
-          src: "assets/works/heeyoung-talk-2.jpg",
-          alt: "희영 〈레즈비언 인터뷰 ep.2〉 토크 콘텐츠 스틸 — 검은 긴 머리를 묶은 희영의 옆얼굴 클로즈업",
-          caption: ""
-        },
-        {
           src: "assets/works/heeyoung-talk-3.jpg",
-          alt: "희영 〈레즈비언 인터뷰 ep.2〉 토크 콘텐츠 스틸 — 소파에 앉아 피자를 먹으며 이야기하는 세 사람을 담은 와이드 컷",
+          alt: "희영 인터뷰 토크 콘텐츠 스틸 — 소파에 앉아 피자를 먹으며 이야기하는 세 사람을 담은 와이드 컷",
           caption: ""
         },
         {
           src: "assets/works/heeyoung-talk-4.jpg",
-          alt: "희영 〈레즈비언 인터뷰 ep.2〉 토크 콘텐츠 스틸 — 회색 슬리브리스 차림의 희영이 테이블 위 병을 집어 드는 모습",
+          alt: "희영 인터뷰 토크 콘텐츠 스틸 — 회색 슬리브리스 차림의 희영이 테이블 위 병을 집어 드는 모습",
           caption: ""
         }
       ]
@@ -217,18 +207,18 @@
       sub: "2026.08 · BL 드라마 메이킹필름 · 스틸 3장",
       items: [
         {
-          src: "assets/works/ddol-bts-1.jpg",
-          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 촬영장 식사 자리에서 배우들과 스태프가 둘러앉아 이야기하는 모습",
+          src: "assets/works/ddol-bts-1.jpg?v=20261202i",
+          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 헬스장에서 운동하는 배우 곁에서 감독이 자세를 살펴보는 모습",
           caption: ""
         },
         {
-          src: "assets/works/ddol-bts-2.jpg",
-          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 세트장에서 감독이 시네마 카메라 옆에서 이야기하는 모습",
+          src: "assets/works/ddol-bts-2.jpg?v=20261202i",
+          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 소파에 마주 앉아 손을 잡고 눈을 맞추는 두 배우",
           caption: ""
         },
         {
-          src: "assets/works/ddol-bts-3.jpg",
-          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 소파에 앉아 손을 잡고 있는 두 배우",
+          src: "assets/works/ddol-bts-3.jpg?v=20261202i",
+          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 리허설 중 한 배우가 다른 배우의 팔에 기대는 모습",
           caption: ""
         }
       ]
