@@ -238,6 +238,32 @@
         }
       ]
     },
+    bellman: {
+      label: "벨망×아이키 팝업&팬밋업 현장 스케치",
+      sub: "2026.05 · 모녀 향 체험 팝업 & 팬밋업 · 스틸 4장",
+      items: [
+        {
+          src: "assets/works/bellman-aiki-1.jpg",
+          alt: "벨망×아이키 팝업&팬밋업 현장 — 성수동 팝업 공간에서 마이크를 든 두 사람",
+          caption: "현장 1 · 팝업 공간의 두 사람"
+        },
+        {
+          src: "assets/works/bellman-aiki-2.jpg",
+          alt: "벨망×아이키 팬밋업 현장 — 얼굴을 맞대고 엄지와 손가락 하트를 만든 두 사람",
+          caption: "현장 2 · 팬들과 함께한 순간"
+        },
+        {
+          src: "assets/works/bellman-aiki-3.jpg",
+          alt: "벨망×아이키 팝업 현장 — 카운터 앞에서 선물 가방을 받는 방문객들",
+          caption: "현장 3 · 카운터와 선물 가방"
+        },
+        {
+          src: "assets/works/bellman-aiki-4.jpg",
+          alt: "벨망×아이키 팬밋업 현장 — 향 조합대 앞에서 사인을 하는 모습을 뒤에서 담은 컷",
+          caption: "현장 4 · 사인회"
+        }
+      ]
+    },
     lovebattle: {
       label: "《러브앤드배틀》",
       sub: "2026.02 · 스틸 · 포스터 3장",

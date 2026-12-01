@@ -50,6 +50,7 @@
 《즐거운 나의》(`joyful-mine-1.jpg`~`5.jpg`, 메인 썸네일은 `joyful-mine-3.jpg` — 새벽 갯벌길),
 《우리의 이름》(`our-name-still-1.jpg`, `our-name-still-2.jpg`, `our-name-poster.jpg`),
 서사임당 라이브 커머스(`seosaimdang-1.jpg`~`3.jpg`, 메인 썸네일은 `seosaimdang-2.jpg`),
+벨망×아이키 팝업&팬밋업 현장 스케치(`bellman-aiki-1.jpg`~`4.jpg`, 메인 썸네일은 `bellman-aiki-1.jpg` — 팝업 공간의 두 사람),
 스튜디오 포토(`studio-photo-1.jpg`~`3.jpg`),
 동물 및 풍경(`nature-animal-1.jpg`~`3.jpg`, 메인 썸네일은 `nature-animal-1.jpg` — 수조의 흰동가리)처럼
 카드 썸네일을 누르면 라이트박스 갤러리가 열립니다.
@@ -68,6 +69,8 @@
 세로 사진은 `.shot-photo.is-portrait` 로 얼굴이 잘리지 않게 `object-position` 을 조정합니다.
 9:16 세로 현장컷을 쓰는 서사임당 카드는 `.work-card-seosaimdang` 규칙에서 `center 18%` 로 잡아
 호스트 얼굴과 TeamBrains 로고가 16:10 썸네일 안에 함께 남습니다.
+벨망×아이키 카드도 9:16 세로 릴스에서 발췌한 스틸이라 `.work-card-bellman` 규칙에서 `center 30%` 로 잡아
+두 사람의 얼굴이 16:10 썸네일 안에 들어오게 했습니다.
 갤러리에 들어갈 이미지 목록은 `script.js` 의 `galleries` 객체에서 고칩니다.
 갤러리 모달 마크업은 `index.html` 맨 아래 `#workLightbox` 입니다.
 
