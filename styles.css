@@ -192,6 +192,28 @@ img, svg { display: block; max-width: 100%; }
 .btn-copy:hover { border-color: rgba(163, 188, 120, 0.5); background: rgba(163, 188, 120, 0.09); }
 .btn-copy.is-done { background: var(--pill); color: var(--ink); border-color: var(--pill); }
 
+/* ── 연락 수단 아이콘 · 라벨 ────────────────── */
+.ico { display: inline-flex; align-items: center; color: var(--dim); flex: none; }
+.ico svg { width: 14px; height: 14px; }
+
+.btn-contact {
+  gap: 9px;
+  padding-left: 16px;
+  padding-right: 20px;
+  text-align: left;
+}
+.btn-contact .btn-tag {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.btn-contact .btn-val { font-size: 14px; letter-spacing: -0.01em; }
+.btn-primary.btn-contact .ico { color: rgba(17, 21, 16, 0.72); }
+.btn-primary.btn-contact .btn-tag { background: rgba(17, 21, 16, 0.13); color: var(--ink); }
+.btn-ghost.btn-contact .btn-tag { background: rgba(163, 188, 120, 0.16); color: var(--fg); }
+
 /* ── hero ────────────────────────────────────────────── */
 .hero {
   position: relative;
@@ -857,6 +879,9 @@ html.no-scroll body { overflow: hidden; }
 }
 .profile-list { margin-top: 18px; display: grid; gap: 14px; }
 .profile-list dt {
+  display: flex;
+  align-items: center;
+  gap: 5px;
   font-size: 11px;
   color: var(--dim);
   margin-bottom: 3px;
@@ -964,13 +989,16 @@ html.no-scroll body { overflow: hidden; }
 
 .contact-row {
   display: grid;
-  grid-template-columns: 96px minmax(0, 1fr) auto;
+  grid-template-columns: 178px minmax(0, 1fr) auto;
   align-items: center;
   gap: 16px;
   padding: 20px 0;
   border-bottom: 1px solid var(--line-soft);
 }
 .contact-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
   font-size: 12px;
   color: var(--dim);
 }
@@ -1095,6 +1123,9 @@ html.no-scroll body { overflow: hidden; }
   .hero-actions { margin-top: 28px; gap: 10px; }
   .btn-primary { padding: 11px 20px; font-size: 14px; }
   .btn-ghost { padding: 9px 14px; font-size: 12.5px; }
+  .btn-contact { padding-left: 13px; padding-right: 15px; white-space: normal; }
+  .btn-contact .btn-tag { font-size: 10.5px; padding: 2px 8px; }
+  .btn-contact .btn-val { font-size: 12.5px; overflow-wrap: anywhere; }
 
   .facts {
     grid-template-columns: minmax(0, 1fr);
