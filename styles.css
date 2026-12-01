@@ -831,6 +831,7 @@ html.no-scroll body { overflow: hidden; }
 }
 
 /* single-image galleries (profile portrait) hide arrows and counter */
+.lightbox.is-single .lightbox-panel { width: min(100%, 720px); }
 .lightbox.is-single .lightbox-stage { grid-template-columns: minmax(0, 1fr); }
 .lightbox.is-single .lightbox-nav { display: none; }
 .lightbox.is-single .lightbox-count { display: none; }
