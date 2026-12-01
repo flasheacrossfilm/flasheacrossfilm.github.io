@@ -254,8 +254,8 @@
         },
         {
           src: "assets/works/bellman-aiki-3.jpg",
-          alt: "벨망×아이키 팝업 현장 — 카운터 앞에서 선물 가방을 받는 방문객들",
-          caption: "현장 3 · 카운터와 선물 가방"
+          alt: "벨망×아이키 팝업 현장 — 병에 담긴 향을 나란히 맡아보는 두 사람",
+          caption: "현장 3 · 향을 맡아보는 순간"
         },
         {
           src: "assets/works/bellman-aiki-4.jpg",
