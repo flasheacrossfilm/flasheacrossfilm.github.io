@@ -323,7 +323,6 @@ img, svg { display: block; max-width: 100%; }
   border-color: rgba(163, 188, 120, 0.38);
   background: rgba(163, 188, 120, 0.055);
 }
-.card:hover .shot-word { color: rgba(190, 206, 165, 0.5); }
 
 /* works — 영상 · 비디오그래피 / 포토 두 묶음 */
 .work-grid {
@@ -478,23 +477,6 @@ img, svg { display: block; max-width: 100%; }
   background: rgba(17, 21, 16, 0.55);
 }
 
-.shot-word {
-  position: relative;
-  font-size: clamp(20px, 2.4vw, 28px);
-  font-weight: 600;
-  letter-spacing: -0.035em;
-  line-height: 1.2;
-  color: rgba(190, 206, 165, 0.36);
-  transition: color 0.25s var(--ease);
-}
-
-.shot-note {
-  position: relative;
-  font-size: 11px;
-  letter-spacing: -0.005em;
-  color: var(--dim);
-}
-
 .card-body { padding: 18px 20px 20px; }
 
 .card-top {
@@ -578,6 +560,11 @@ img, svg { display: block; max-width: 100%; }
 .work-card-lovebattle .card-link { cursor: pointer; }
 .work-card-docu { cursor: zoom-in; }
 .work-card-docu .card-link { cursor: pointer; }
+.work-card-seosaimdang { cursor: zoom-in; }
+.work-card-seosaimdang .card-link { cursor: pointer; }
+
+/* 세로 현장컷 카드 — 호스트 얼굴과 TeamBrains 로고가 함께 남도록 위쪽 기준 */
+.work-card-seosaimdang .shot.shot-photo img { object-position: center 18%; }
 
 /* 정면 전신 컷 카드 — 16:10으로 잘라도 머리가 잘리지 않게 위쪽을 기준으로 */
 .work-card-studio .shot.shot-photo img { object-position: center top; }
@@ -613,13 +600,6 @@ img, svg { display: block; max-width: 100%; }
   transition: transform 0.25s var(--ease), color 0.25s var(--ease);
 }
 .card-wide:hover .ig-arrow { transform: translate(2px, -2px); color: var(--fg); }
-
-.grid-note {
-  margin-top: 18px;
-  font-size: 12px;
-  line-height: 1.7;
-  color: var(--dim);
-}
 
 /* ── lightbox (《해마》 · 스튜디오 포토 gallery) ────────── */
 html.no-scroll,
@@ -1184,7 +1164,6 @@ html.no-scroll body { overflow: hidden; }
 
 @media (max-width: 380px) {
   .site-nav a { padding: 6px 7px; font-size: 11.5px; }
-  .shot-word { font-size: 19px; }
 }
 
 /* ── motion & print ──────────────────────────────────── */

@@ -165,6 +165,27 @@
 
   /* ── 작업물 갤러리 (라이트박스) ─────────────────────── */
   var galleries = {
+    seosaimdang: {
+      label: "서사임당 라이브 커머스",
+      sub: "2026.08 — 현재 · 라이브 커머스 · 쇼츠 · 스틸 3장",
+      items: [
+        {
+          src: "assets/works/seosaimdang-2.jpg",
+          alt: "서사임당 라이브 커머스 현장 — TeamBrains 로고 아래 테이블에 영어 전집을 펼쳐 두고 방송을 진행하는 호스트",
+          caption: "현장 1 · TeamBrains 라이브 스튜디오"
+        },
+        {
+          src: "assets/works/seosaimdang-1.jpg",
+          alt: "서사임당 라이브 커머스 쇼츠 촬영 — 밥 위에 올린 노른자를 칼로 가르는 클로즈업",
+          caption: "현장 2 · 쇼츠 촬영, 노른자 클로즈업"
+        },
+        {
+          src: "assets/works/seosaimdang-3.jpg",
+          alt: "서사임당 라이브 스튜디오 — 대형 소프트박스 조명과 삼각대에 올린 카메라, 멀티캠 세팅",
+          caption: "현장 3 · 조명과 멀티캠 세팅"
+        }
+      ]
+    },
     reckoff: {
       label: "《렉오프키스온》",
       sub: "2026.08 · 스틸 3장",
@@ -191,14 +212,14 @@
       sub: "2026.07 · 단편영화 · 스틸 5장",
       items: [
         {
-          src: "assets/works/joyful-mine-1.jpg",
-          alt: "《즐거운 나의》 스틸 — 차 안에서 창밖의 물빛을 바라보는 인물",
-          caption: "스틸 1 · 차 안, 창밖의 물빛"
+          src: "assets/works/joyful-mine-2.jpg",
+          alt: "《즐거운 나의》 스틸 — 따뜻한 빛이 드는 나무 창호 옆에서 옆얼굴을 보이는 인물",
+          caption: "스틸 1 · 창가의 옆얼굴"
         },
         {
-          src: "assets/works/joyful-mine-2.jpg",
-          alt: "《즐거운 나의》 스틸 — 따뜻한 빛이 드는 창가에 앉아 옆얼굴을 보이는 인물",
-          caption: "스틸 2 · 창가의 옆얼굴"
+          src: "assets/works/joyful-mine-1.jpg",
+          alt: "《즐거운 나의》 스틸 — 차 안에서 창밖의 물빛을 바라보는 인물",
+          caption: "스틸 2 · 차 안, 창밖의 물빛"
         },
         {
           src: "assets/works/joyful-mine-3.jpg",

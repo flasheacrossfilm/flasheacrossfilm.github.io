@@ -31,19 +31,21 @@
 - **작업물 카드**: `index.html`의 작업물 섹션이 `영상 · 비디오그래피`와 `포토` 두 묶음(`.work-group`)으로 나뉘어 있고,
   묶음마다 `.work-grid` 가 하나씩 있습니다. 카드는 최신 작업이 위로 오도록 시간 역순으로 두고,
   새 작업은 해당 묶음의 맨 위에 붙입니다.
-  카드마다 `shot-tag`(분야), `shot-word`(제목), `shot-note`(상태 안내), `chip`(역할)을 바꾸면 됩니다.
+  카드마다 `shot-tag`(분야), `shot-count`(스틸 장수 배지), `chip`(역할)을 바꾸면 되고,
+  외부 링크는 `.card-links` 안에 `.card-link` 로 달면 카드 갤러리 대신 그 주소로 새 창이 열립니다.
 - **이력 항목**: `#history` 안 `.timeline` 의 `<li>` 를 복사해 연도를 바꿉니다.
 - **연락처**: `#contact` 의 `href`(`tel:`, `mailto:`)와 `data-copy` 값을 함께 바꿔 주세요.
 
 ## 썸네일 · 갤러리
 
-작업물 썸네일 이미지는 `assets/works/` 폴더에 있습니다.
+작업물 썸네일 이미지는 `assets/works/` 폴더에 있고, 모든 카드가 실제 썸네일과 라이트박스 갤러리를 갖습니다.
 《해마》(`haema-still-1.jpg`, `haema-still-2.jpg`, `haema-poster.jpg`),
-《즐거운 나의》(`joyful-mine-1.jpg`~`5.jpg`),
-《우리의 이름》(`our-name-still-1.jpg`, `our-name-still-2.jpg`, `our-name-poster.jpg`)와
-스튜디오 포토(`studio-photo-1.jpg`~`3.jpg`)는 카드 썸네일을 누르면 라이트박스 갤러리가 열립니다.
-《우리의 이름》 카드는 카드의 아무 곳이나 눌러도 갤러리가 열리고, 카드 하단의 KMDb·예고편 링크는
-링크 주소로 새 창에서 열립니다.
+《즐거운 나의》(`joyful-mine-1.jpg`~`5.jpg`, 메인 썸네일은 `joyful-mine-2.jpg`),
+《우리의 이름》(`our-name-still-1.jpg`, `our-name-still-2.jpg`, `our-name-poster.jpg`),
+서사임당 라이브 커머스(`seosaimdang-1.jpg`~`3.jpg`, 메인 썸네일은 `seosaimdang-2.jpg`),
+스튜디오 포토(`studio-photo-1.jpg`~`3.jpg`)처럼 카드 썸네일을 누르면 라이트박스 갤러리가 열립니다.
+《우리의 이름》·서사임당 카드는 카드의 아무 곳이나 눌러도 갤러리가 열리고,
+카드 하단의 외부 링크(KMDb·예고편, 라이브·쇼츠)는 링크 주소로 새 창에서 열립니다.
 
 ```html
 <button class="shot shot-photo" type="button" data-gallery="haema" aria-haspopup="dialog" aria-controls="workLightbox" aria-label="《해마》 스틸과 포스터 3장 크게 보기">
@@ -55,6 +57,8 @@
 
 `styles.css` 의 `.shot img` 규칙이 카드 비율(16:10)에 맞춰 잘라 보여 주고,
 세로 사진은 `.shot-photo.is-portrait` 로 얼굴이 잘리지 않게 `object-position` 을 조정합니다.
+9:16 세로 현장컷을 쓰는 서사임당 카드는 `.work-card-seosaimdang` 규칙에서 `center 18%` 로 잡아
+호스트 얼굴과 TeamBrains 로고가 16:10 썸네일 안에 함께 남습니다.
 갤러리에 들어갈 이미지 목록은 `script.js` 의 `galleries` 객체에서 고칩니다.
 갤러리 모달 마크업은 `index.html` 맨 아래 `#workLightbox` 입니다.
 
