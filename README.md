@@ -50,6 +50,7 @@
 《즐거운 나의》(`joyful-mine-1.jpg`~`5.jpg`, 메인 썸네일은 `joyful-mine-3.jpg` — 새벽 갯벌길),
 《우리의 이름》(`our-name-still-1.jpg`, `our-name-still-2.jpg`, `our-name-poster.jpg`),
 서사임당 라이브 커머스(`seosaimdang-1.jpg`~`3.jpg`, 메인 썸네일은 `seosaimdang-2.jpg`),
+인플루언서 희영 유튜브 토크콘텐츠(`heeyoung-talk-1.jpg`~`4.jpg`, 메인 썸네일은 `heeyoung-talk-1.jpg` — 세 사람이 소파에 앉아 이야기하는 와이드 컷),
 벨망×아이키 팝업&팬밋업 현장 스케치(`bellman-aiki-1.jpg`~`4.jpg`, 메인 썸네일은 `bellman-aiki-1.jpg` — 팝업 공간의 두 사람),
 스튜디오 포토(`studio-photo-1.jpg`~`3.jpg`),
 동물 및 풍경(`nature-animal-1.jpg`~`3.jpg`, 메인 썸네일은 `nature-animal-1.jpg` — 수조의 흰동가리)처럼
@@ -71,7 +72,10 @@
 호스트 얼굴과 TeamBrains 로고가 16:10 썸네일 안에 함께 남습니다.
 벨망×아이키 카드도 9:16 세로 릴스에서 발췌한 스틸이라 `.work-card-bellman` 규칙에서 `center 30%` 로 잡아
 두 사람의 얼굴이 16:10 썸네일 안에 들어오게 했습니다.
+희영 토크콘텐츠 카드는 유튜브 16:9 원본에서 발췌해 16:10으로 중앙 크롭합니다.
 갤러리에 들어갈 이미지 목록은 `script.js` 의 `galleries` 객체에서 고칩니다.
+라이트박스 이미지 설명(caption)은 전부 비워 두었습니다. `styles.css` 의 `.lightbox-caption:empty` 규칙 때문에
+설명이 없는 이미지는 캡션 영역이 아예 접혀 보입니다.
 갤러리 모달 마크업은 `index.html` 맨 아래 `#workLightbox` 입니다.
 
 ## 참고

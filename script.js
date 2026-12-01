@@ -172,17 +172,43 @@
         {
           src: "assets/works/seosaimdang-2.jpg",
           alt: "서사임당 라이브 커머스 현장 — TeamBrains 로고 아래 테이블에 영어 전집을 펼쳐 두고 방송을 진행하는 호스트",
-          caption: "현장 1 · TeamBrains 라이브 스튜디오"
+          caption: ""
         },
         {
           src: "assets/works/seosaimdang-1.jpg",
           alt: "서사임당 라이브 커머스 쇼츠 촬영 — 밥 위에 올린 노른자를 칼로 가르는 클로즈업",
-          caption: "현장 2 · 쇼츠 촬영, 노른자 클로즈업"
+          caption: ""
         },
         {
           src: "assets/works/seosaimdang-3.jpg",
           alt: "서사임당 라이브 스튜디오 — 대형 소프트박스 조명과 삼각대에 올린 카메라, 멀티캠 세팅",
-          caption: "현장 3 · 조명과 멀티캠 세팅"
+          caption: ""
+        }
+      ]
+    },
+    heeyoung: {
+      label: "인플루언서 희영 유튜브 토크콘텐츠",
+      sub: "2026.08 · 유튜브 토크콘텐츠 · 스틸 4장",
+      items: [
+        {
+          src: "assets/works/heeyoung-talk-1.jpg",
+          alt: "인플루언서 희영 유튜브 토크콘텐츠 현장 — 소파에 나란히 앉아 이야기를 나누는 희영과 게스트 두 사람, 앞 테이블에 피자",
+          caption: ""
+        },
+        {
+          src: "assets/works/heeyoung-talk-2.jpg",
+          alt: "인플루언서 희영 유튜브 토크콘텐츠 스틸 — 검은 긴 머리를 묶고 회색 슬리브리스 차림으로 옆을 바라보는 희영",
+          caption: ""
+        },
+        {
+          src: "assets/works/heeyoung-talk-3.jpg",
+          alt: "인플루언서 희영 유튜브 토크콘텐츠 스틸 — 소파에 앉은 세 사람이 함께 웃고 있는 순간",
+          caption: ""
+        },
+        {
+          src: "assets/works/heeyoung-talk-4.jpg",
+          alt: "인플루언서 희영 유튜브 토크콘텐츠 스틸 — 피자를 든 채 이야기하는 게스트와 옆에서 듣는 두 사람",
+          caption: ""
         }
       ]
     },
@@ -193,17 +219,17 @@
         {
           src: "assets/works/reckoff-still-2.jpg",
           alt: "《렉오프키스온》 스틸 — 조명을 받은 인물의 옆얼굴, 뒤로 스튜디오 모니터",
-          caption: "스틸 1 · 스튜디오의 옆얼굴"
+          caption: ""
         },
         {
           src: "assets/works/reckoff-still-1.jpg",
           alt: "《렉오프키스온》 스틸 — 유리 부스 안에서 마주 선 두 사람, 한 사람은 종이컵을, 한 사람은 대본과 헤드폰을 들고 있다",
-          caption: "스틸 2 · 부스에서 마주 선 두 사람"
+          caption: ""
         },
         {
           src: "assets/works/reckoff-still-3.jpg",
           alt: "《렉오프키스온》 스틸 — 컨트롤룸에서 의자에 앉은 사람에게 다가가 허리를 굽힌 사람",
-          caption: "스틸 3 · 컨트롤룸"
+          caption: ""
         }
       ]
     },
@@ -214,27 +240,27 @@
         {
           src: "assets/works/joyful-mine-3.jpg",
           alt: "《즐거운 나의》 스틸 — 새벽빛이 내려앉은 갯벌길에 홀로 서 있는 인물",
-          caption: "스틸 1 · 새벽 갯벌길"
+          caption: ""
         },
         {
           src: "assets/works/joyful-mine-2.jpg",
           alt: "《즐거운 나의》 스틸 — 따뜻한 빛이 드는 나무 창호 옆에서 옆얼굴을 보이는 인물",
-          caption: "스틸 2 · 창가의 옆얼굴"
+          caption: ""
         },
         {
           src: "assets/works/joyful-mine-1.jpg",
           alt: "《즐거운 나의》 스틸 — 차 안에서 창밖의 물빛을 바라보는 인물",
-          caption: "스틸 3 · 차 안, 창밖의 물빛"
+          caption: ""
         },
         {
           src: "assets/works/joyful-mine-4.jpg",
           alt: "《즐거운 나의》 스틸 — 어두운 방 안에서 낮게 몸을 숙인 인물",
-          caption: "스틸 4 · 방 안, 낮게 앉아"
+          caption: ""
         },
         {
           src: "assets/works/joyful-mine-5.jpg",
           alt: "《즐거운 나의》 스틸 — 새벽 물가 도로를 달리는 인물",
-          caption: "스틸 5 · 달리는 새벽길"
+          caption: ""
         }
       ]
     },
@@ -245,22 +271,22 @@
         {
           src: "assets/works/bellman-aiki-1.jpg",
           alt: "벨망×아이키 팝업&팬밋업 현장 — 성수동 팝업 공간에서 마이크를 든 두 사람",
-          caption: "현장 1 · 팝업 공간의 두 사람"
+          caption: ""
         },
         {
           src: "assets/works/bellman-aiki-2.jpg",
           alt: "벨망×아이키 팬밋업 현장 — 얼굴을 맞대고 엄지와 손가락 하트를 만든 두 사람",
-          caption: "현장 2 · 팬들과 함께한 순간"
+          caption: ""
         },
         {
           src: "assets/works/bellman-aiki-3.jpg",
           alt: "벨망×아이키 팝업 현장 — 병에 담긴 향을 나란히 맡아보는 두 사람",
-          caption: "현장 3 · 향을 맡아보는 순간"
+          caption: ""
         },
         {
           src: "assets/works/bellman-aiki-4.jpg",
           alt: "벨망×아이키 팬밋업 현장 — 향 조합대 앞에서 사인을 하는 모습을 뒤에서 담은 컷",
-          caption: "현장 4 · 사인회"
+          caption: ""
         }
       ]
     },
@@ -271,17 +297,17 @@
         {
           src: "assets/works/lovebattle-still-2.jpg",
           alt: "《러브앤드배틀》 스틸 — 밤거리에서 셀피를 찍는 두 사람",
-          caption: "스틸 1 · 밤거리의 셀피"
+          caption: ""
         },
         {
           src: "assets/works/lovebattle-still-1.jpg",
           alt: "《러브앤드배틀》 스틸 — 문가에서 마주 본 두 사람",
-          caption: "스틸 2 · 마주 본 두 사람"
+          caption: ""
         },
         {
           src: "assets/works/lovebattle-poster.jpg",
           alt: "《러브앤드배틀》 포스터 — 러브앤드배틀 LOVE AND BATTLE 타이틀과 출연자 다섯 명",
-          caption: "포스터 · 러브앤드배틀 Love and Battle"
+          caption: ""
         }
       ]
     },
@@ -292,17 +318,17 @@
         {
           src: "assets/works/haema-still-1.jpg",
           alt: "《해마》 스틸 — 밤 골목에 서 있는 교복 차림의 인물",
-          caption: "스틸 1 · 밤 골목"
+          caption: ""
         },
         {
           src: "assets/works/haema-still-2.jpg",
           alt: "《해마》 스틸 — 푸른 조명 아래 랜턴이 켜진 옥상",
-          caption: "스틸 2 · 옥상의 랜턴"
+          caption: ""
         },
         {
           src: "assets/works/haema-poster.jpg",
           alt: "《해마》 포스터 — 벽돌담 앞을 걷는 두 인물과 해마 Hippocampus 타이틀",
-          caption: "포스터 · 해마 Hippocampus"
+          caption: ""
         }
       ]
     },
@@ -313,17 +339,17 @@
         {
           src: "assets/works/our-name-still-2.jpg",
           alt: "《우리의 이름》 스틸 — 노을을 배경으로 마주 보고 서 있는 두 인물",
-          caption: "스틸 1 · 노을 앞의 두 사람"
+          caption: ""
         },
         {
           src: "assets/works/our-name-still-1.jpg",
           alt: "《우리의 이름》 스틸 — 바닷가에서 갈매기를 가리키는 학생들",
-          caption: "스틸 2 · 바닷가에서"
+          caption: ""
         },
         {
           src: "assets/works/our-name-poster.jpg",
           alt: "《우리의 이름》 포스터 — 교실에서 손을 든 학생들과 필름 라벨 위의 타이틀",
-          caption: "포스터 · 2025.11.26"
+          caption: ""
         }
       ]
     },
@@ -334,17 +360,17 @@
         {
           src: "assets/works/docu-still-2.jpg",
           alt: "고려인 청소년 다큐멘터리 스틸 — 실내 공간을 나란히 걸어가는 청소년들의 뒷모습",
-          caption: "스틸 1 · 함께 걷던 길"
+          caption: ""
         },
         {
           src: "assets/works/docu-still-1.jpg",
           alt: "고려인 청소년 다큐멘터리 스틸 — 'Y-틴 고려인 청소년 함께 하는 활동' 글자가 붙은 화이트보드",
-          caption: "스틸 2 · Y-틴 고려인 청소년 함께 하는 활동"
+          caption: ""
         },
         {
           src: "assets/works/docu-still-3.jpg",
           alt: "고려인 청소년 다큐멘터리 스틸 — 파란 하늘을 배경으로 뻗은 은행나무 가지와 잎",
-          caption: "스틸 3 · 은행잎 사이로"
+          caption: ""
         }
       ]
     },
@@ -366,17 +392,17 @@
         {
           src: "assets/works/studio-photo-3.jpg",
           alt: "스튜디오 인물 화보 — 정면을 바라보며 서 있는 전신",
-          caption: "화보 1 · 정면 전신"
+          caption: ""
         },
         {
           src: "assets/works/studio-photo-2.jpg",
           alt: "스튜디오 인물 화보 — 의자에 기대어 정면을 바라보는 인물",
-          caption: "화보 2 · 의자에 기대어"
+          caption: ""
         },
         {
           src: "assets/works/studio-photo-1.jpg",
           alt: "스튜디오 인물 화보 — 옆으로 기울인 상반신",
-          caption: "화보 3 · 기울인 포즈"
+          caption: ""
         }
       ]
     },
@@ -387,17 +413,17 @@
         {
           src: "assets/works/nature-animal-1.jpg",
           alt: "어두운 수조 속에서 헤엄치는 흰동가리 — 주황색 몸에 흰 줄무늬",
-          caption: "사진 1 · 수조의 흰동가리"
+          caption: ""
         },
         {
           src: "assets/works/nature-animal-2.jpg",
           alt: "가지에 달린 붉은 단풍잎과 뒤로 번지는 가을 나뭇가지 보케",
-          caption: "사진 2 · 붉은 단풍"
+          caption: ""
         },
         {
           src: "assets/works/nature-animal-3.jpg",
           alt: "수조 안을 가득 채운 주황빛 물고기 떼",
-          caption: "사진 3 · 물고기 떼"
+          caption: ""
         }
       ]
     },
@@ -408,17 +434,17 @@
         {
           src: "assets/works/snap-photo-1.jpg",
           alt: "야외 스냅 — 물보라가 흩날리는 물가에서 활짝 웃는 인물",
-          caption: "스냅 1 · 물보라 속에서"
+          caption: ""
         },
         {
           src: "assets/works/snap-photo-3.jpg",
           alt: "야외 스냅 — 비 온 뒤 물가에서 바람에 머리카락이 날리는 인물",
-          caption: "스냅 2 · 바람 부는 물가"
+          caption: ""
         },
         {
           src: "assets/works/snap-photo-2.jpg",
           alt: "야외 스냅 — 비에 젖은 야외 계단에 앉아 있는 인물을 위에서 내려다본 구도",
-          caption: "스냅 3 · 젖은 계단"
+          caption: ""
         }
       ]
     }
