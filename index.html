@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="styles.css?v=20261202j">
+<link rel="stylesheet" href="styles.css?v=20261202k">
 <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -143,7 +143,14 @@
 
       <div class="section-body">
 
-        <div class="work-group">
+        <!-- 작업물 카테고리 탭 — script.js 가 .is-ready 를 붙이면 보입니다 -->
+        <div class="works-tabs" role="tablist" aria-label="작업물 카테고리">
+          <button class="works-tab" type="button" role="tab" id="works-tab-film" aria-controls="works-film" aria-selected="true" tabindex="0">영화 · 드라마<span class="tab-n">4</span></button>
+          <button class="works-tab" type="button" role="tab" id="works-tab-video" aria-controls="works-video" aria-selected="false" tabindex="-1">영상 · 커머스 · 다큐<span class="tab-n">7</span></button>
+          <button class="works-tab" type="button" role="tab" id="works-tab-photo" aria-controls="works-photo" aria-selected="false" tabindex="-1">포토<span class="tab-n">3</span></button>
+        </div>
+
+        <div class="work-group" id="works-film" role="tabpanel" aria-labelledby="works-tab-film">
           <h3 class="group-head">영화 · 드라마</h3>
           <div class="work-grid">
 
@@ -218,7 +225,7 @@
           </div>
         </div>
 
-        <div class="work-group">
+        <div class="work-group" id="works-video" role="tabpanel" aria-labelledby="works-tab-video">
           <h3 class="group-head">영상 · 커머스 · 다큐</h3>
           <div class="work-grid">
 
@@ -353,7 +360,7 @@
           </div>
         </div>
 
-        <div class="work-group">
+        <div class="work-group" id="works-photo" role="tabpanel" aria-labelledby="works-tab-photo">
           <h3 class="group-head">포토</h3>
           <div class="work-grid">
 
@@ -734,6 +741,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="script.js?v=20261202j"></script>
+<script src="script.js?v=20261202k"></script>
 </body>
 </html>

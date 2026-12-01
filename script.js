@@ -92,6 +92,106 @@
     revealEls.forEach(function (el) { el.classList.add("is-in"); });
   }
 
+  /* ── 작업물 카테고리 탭 ─────────────────────────────── */
+  var worksTabs = doc.querySelector(".works-tabs");
+  if (worksTabs) {
+    var tabs = Array.prototype.slice.call(worksTabs.querySelectorAll("[role='tab']"));
+    var panels = tabs.map(function (tab) {
+      return doc.getElementById(tab.getAttribute("aria-controls"));
+    });
+
+    // cards inside a panel that was hidden never met the observer, so show them on entry
+    var revealPanel = function (panel) {
+      if (!panel) return;
+      var fresh = Array.prototype.slice.call(panel.querySelectorAll(".reveal:not(.is-in)"));
+      fresh.forEach(function (el, i) {
+        if (reduceMotion) { el.classList.add("is-in"); return; }
+        window.setTimeout(function () { el.classList.add("is-in"); }, Math.min(i * 55, 330));
+      });
+    };
+
+    var activateTab = function (index, options) {
+      options = options || {};
+      var chosen = index >= 0 && index < tabs.length ? index : 0;
+
+      tabs.forEach(function (tab, i) {
+        var on = i === chosen;
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+        tab.tabIndex = on ? 0 : -1;
+
+        var panel = panels[i];
+        if (!panel) return;
+        panel.hidden = !on;
+        panel.classList.remove("is-active");
+        if (on) {
+          void panel.offsetWidth; // restart the fade on every entry
+          panel.classList.add("is-active");
+        }
+      });
+
+      if (options.focus && tabs[chosen]) tabs[chosen].focus();
+      if (options.reveal) revealPanel(panels[chosen]);
+    };
+
+    // hidden panels stay in the markup so the no-script page still lists every group
+    worksTabs.classList.add("is-ready");
+
+    var hashId = String(location.hash || "").replace(/^#/, "");
+    var startIndex = 0;
+    panels.forEach(function (panel, i) {
+      if (panel && panel.id === hashId) startIndex = i;
+    });
+    activateTab(startIndex, {});
+
+    // a category deep link (#works-video …) was scrolled to while the panel was still hidden,
+    // so place the tab strip just under the sticky header
+    if (startIndex > 0 && panels[startIndex]) {
+      var headEl = doc.getElementById("siteHeader");
+      var placeSection = function () {
+        var headH = headEl ? headEl.offsetHeight : 64;
+        var stripTop = worksTabs.getBoundingClientRect().top + window.pageYOffset - headH - 24;
+        window.scrollTo(0, Math.max(0, stripTop));
+      };
+      window.requestAnimationFrame(function () {
+        window.requestAnimationFrame(placeSection);
+      });
+    }
+
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener("click", function () {
+        activateTab(i, { reveal: true });
+      });
+    });
+
+    worksTabs.addEventListener("keydown", function (event) {
+      var current = tabs.indexOf(event.target);
+      if (current < 0) return;
+      var next = -1;
+      if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+        next = (current + 1) % tabs.length;
+      } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+        next = (current - 1 + tabs.length) % tabs.length;
+      } else if (event.key === "Home") {
+        next = 0;
+      } else if (event.key === "End") {
+        next = tabs.length - 1;
+      }
+      if (next < 0) return;
+      event.preventDefault();
+      activateTab(next, { focus: true, reveal: true });
+    });
+
+    // #works-film / #works-video / #works-photo can be linked directly
+    window.addEventListener("hashchange", function () {
+      var id = String(location.hash || "").replace(/^#/, "");
+      var found = -1;
+      panels.forEach(function (panel, i) {
+        if (panel && panel.id === id) found = i;
+      });
+      if (found >= 0) activateTab(found, { reveal: true });
+    });
+  }
+
   /* ── toast ─────────────────────────────────────────── */
   var toastTimer = null;
   var showToast = function (message) {

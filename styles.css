@@ -411,6 +411,82 @@ img, svg { display: block; max-width: 100%; }
   background: rgba(163, 188, 120, 0.055);
 }
 
+/* works — category tabs */
+.works-tabs {
+  display: none;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 24px;
+  padding: 5px;
+  border: 1px solid var(--line-soft);
+  border-radius: 999px;
+  background:
+    linear-gradient(180deg, rgba(190, 206, 165, 0.055), rgba(190, 206, 165, 0.018));
+}
+
+/* the strip appears only once the script can drive it */
+.works-tabs.is-ready { display: flex; }
+
+.works-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px 10px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--muted);
+  white-space: nowrap;
+  transition: color 0.2s var(--ease), background 0.25s var(--ease);
+}
+.works-tab:hover { color: var(--fg); background: rgba(190, 206, 165, 0.06); }
+.works-tab[aria-selected="true"] {
+  color: var(--ink);
+  font-weight: 600;
+  background: var(--accent);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+}
+.works-tab[aria-selected="true"]:hover { background: #B2C98A; }
+
+.works-tab .tab-n {
+  padding: 1px 5px 2px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+  color: var(--dim);
+  background: rgba(190, 206, 165, 0.10);
+  transition: background 0.25s var(--ease), color 0.25s var(--ease);
+}
+.works-tab[aria-selected="true"] .tab-n {
+  color: rgba(17, 21, 16, 0.62);
+  background: rgba(17, 21, 16, 0.12);
+}
+
+/* the active tab already names the group */
+.works-tabs.is-ready ~ .work-group .group-head { display: none; }
+
+/* panel swap — soft fade, the tab strip itself never moves */
+.work-group.is-active { animation: works-panel 0.36s var(--ease) both; }
+
+@keyframes works-panel {
+  from { opacity: 0; transform: translateY(9px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* deep-linked category anchors clear the sticky header and the tab strip */
+#works-film,
+#works-video,
+#works-photo {
+  scroll-margin-top: calc(var(--head-h) + 120px);
+}
+
 /* works — 영상 · 비디오그래피 / 포토 두 묶음 */
 .work-grid {
   display: grid;
@@ -1230,6 +1306,19 @@ html.no-scroll body { overflow: hidden; }
   .section-contact .section-head h2 { font-size: 27px; }
   .section-sub { margin-top: 6px; font-size: 13px; }
 
+  .works-tabs.is-ready {
+    flex-wrap: nowrap;
+    gap: 4px;
+    margin-bottom: 18px;
+    padding: 4px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .works-tabs.is-ready::-webkit-scrollbar { display: none; }
+  .works-tab { gap: 6px; padding: 8px 12px 9px; font-size: 12.5px; }
+  .works-tab .tab-n { padding: 1px 4px 2px; font-size: 10px; }
+
   .work-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .work-group + .work-group { margin-top: 34px; }
   .work-group .group-head { margin-bottom: 13px; font-size: 14px; }
@@ -1283,6 +1372,14 @@ html.no-scroll body { overflow: hidden; }
 
 @media (max-width: 380px) {
   .site-nav a { padding: 6px 7px; font-size: 11.5px; }
+  .works-tab { gap: 5px; padding: 8px 11px 9px; font-size: 12px; }
+  .works-tab .tab-n { padding: 1px 4px 2px; font-size: 9.5px; }
+}
+
+/* very narrow phones — keep the three tabs on one line */
+@media (max-width: 340px) {
+  .works-tab { padding: 8px 10px; font-size: 11.5px; }
+  .works-tab .tab-n { display: none; }
 }
 
 /* ── motion & print ──────────────────────────────────── */
@@ -1299,7 +1396,9 @@ html.no-scroll body { overflow: hidden; }
 
 @media print {
   body { background: #fff; color: #000; }
-  .site-header, .toast, .skip-link { display: none; }
+  .site-header, .toast, .skip-link, .works-tabs { display: none; }
+  .work-group[hidden] { display: block; }
+  .work-group > .group-head { display: flex !important; }
   .section { border-color: #ddd; padding: 24px 0; }
   .card, .panel, .approach, .profile-card { border-color: #ddd; }
 }
