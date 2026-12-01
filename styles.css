@@ -863,12 +863,6 @@ html.no-scroll body { overflow: hidden; }
   font-weight: 600;
   letter-spacing: -0.015em;
 }
-.panel-count {
-  font-size: 12px;
-  font-variant-numeric: tabular-nums;
-  color: var(--dim);
-}
-
 .spec-list li {
   display: flex;
   align-items: baseline;
