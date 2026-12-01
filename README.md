@@ -51,6 +51,7 @@
 《우리의 이름》(`our-name-still-1.jpg`, `our-name-still-2.jpg`, `our-name-poster.jpg`),
 서사임당 라이브 커머스(`seosaimdang-1.jpg`~`3.jpg`, 메인 썸네일은 `seosaimdang-2.jpg`),
 인플루언서 희영 유튜브 토크콘텐츠(`heeyoung-talk-1.jpg`~`4.jpg`, 메인 썸네일은 `heeyoung-talk-1.jpg` — 세 사람이 소파에 앉아 이야기하는 와이드 컷),
+김똘똘 BL 드라마 제작 비하인드(`ddol-bts-1.jpg`~`3.jpg`, 메인 썸네일은 `ddol-bts-3.jpg` — 야외 촬영 현장),
 벨망×아이키 팝업&팬밋업 현장 스케치(`bellman-aiki-1.jpg`~`4.jpg`, 메인 썸네일은 `bellman-aiki-1.jpg` — 팝업 공간의 두 사람),
 스튜디오 포토(`studio-photo-1.jpg`~`3.jpg`),
 동물 및 풍경(`nature-animal-1.jpg`~`3.jpg`, 메인 썸네일은 `nature-animal-1.jpg` — 수조의 흰동가리)처럼

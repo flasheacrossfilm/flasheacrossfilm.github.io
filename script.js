@@ -212,6 +212,27 @@
         }
       ]
     },
+    ddol: {
+      label: "김똘똘 BL 드라마 제작 비하인드",
+      sub: "2026.08 · BL 드라마 메이킹필름 · 스틸 3장",
+      items: [
+        {
+          src: "assets/works/ddol-bts-3.jpg",
+          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 야외 촬영지에서 집게를 든 촬영자 앞으로 서 있는 두 배우",
+          caption: ""
+        },
+        {
+          src: "assets/works/ddol-bts-1.jpg",
+          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 연습실에서 웃고 있는 배우와 스태프 세 사람",
+          caption: ""
+        },
+        {
+          src: "assets/works/ddol-bts-2.jpg",
+          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 헬스장 세트에서 촬영 중인 두 배우와 뒤에서 지켜보는 스태프",
+          caption: ""
+        }
+      ]
+    },
     reckoff: {
       label: "《렉오프키스온》",
       sub: "2026.08 · 스틸 3장",

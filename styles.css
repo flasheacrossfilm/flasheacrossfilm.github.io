@@ -651,6 +651,8 @@ img, svg { display: block; max-width: 100%; }
 .work-card-seosaimdang .card-link { cursor: pointer; }
 .work-card-heeyoung { cursor: zoom-in; }
 .work-card-heeyoung .card-link { cursor: pointer; }
+.work-card-ddol { cursor: zoom-in; }
+.work-card-ddol .card-link { cursor: pointer; }
 
 /* 세로 현장컷 카드 — 호스트 얼굴과 TeamBrains 로고가 함께 남도록 위쪽 기준 */
 .work-card-seosaimdang .shot.shot-photo img { object-position: center 18%; }
