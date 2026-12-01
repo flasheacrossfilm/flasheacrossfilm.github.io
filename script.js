@@ -329,7 +329,7 @@
         {
           src: "assets/profile-yeojin.jpg",
           alt: "카메라 리그를 조작하며 촬영하는 김여진의 흑백 현장 사진",
-          caption: "프로필 · 현장에서"
+          caption: ""
         }
       ]
     },
@@ -418,7 +418,7 @@
       var item = active.items[index];
       lbImg.src = item.src;
       lbImg.alt = item.alt;
-      lbCaption.textContent = item.caption;
+      lbCaption.textContent = item.caption || "";
       lbCount.textContent = index + 1 + " / " + active.items.length;
       if (lbTitle) lbTitle.textContent = active.label;
       if (lbSub) lbSub.textContent = active.sub;

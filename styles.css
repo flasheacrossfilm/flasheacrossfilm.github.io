@@ -803,6 +803,7 @@ html.no-scroll body { overflow: hidden; }
   text-align: center;
   color: var(--muted);
 }
+.lightbox-caption:empty { display: none; }
 
 .lightbox-nav {
   display: grid;
