@@ -187,27 +187,27 @@
       ]
     },
     heeyoung: {
-      label: "인플루언서 희영 유튜브 토크콘텐츠",
+      label: "희영 〈레즈비언 인터뷰 ep.2〉 토크 콘텐츠",
       sub: "2026.08 · 유튜브 토크콘텐츠 · 스틸 4장",
       items: [
         {
           src: "assets/works/heeyoung-talk-1.jpg",
-          alt: "인플루언서 희영 유튜브 토크콘텐츠 현장 — 소파에 나란히 앉아 이야기를 나누는 희영과 게스트 두 사람, 앞 테이블에 피자",
+          alt: "희영 〈레즈비언 인터뷰 ep.2〉 토크 콘텐츠 현장 — 소파에 나란히 앉아 피자를 먹으며 이야기를 나누는 규진·나라·희영",
           caption: ""
         },
         {
           src: "assets/works/heeyoung-talk-2.jpg",
-          alt: "인플루언서 희영 유튜브 토크콘텐츠 스틸 — 검은 긴 머리를 묶고 회색 슬리브리스 차림으로 옆을 바라보는 희영",
+          alt: "희영 〈레즈비언 인터뷰 ep.2〉 토크 콘텐츠 스틸 — 검은 긴 머리를 묶은 희영의 옆얼굴 클로즈업",
           caption: ""
         },
         {
           src: "assets/works/heeyoung-talk-3.jpg",
-          alt: "인플루언서 희영 유튜브 토크콘텐츠 스틸 — 소파에 앉은 세 사람이 함께 웃고 있는 순간",
+          alt: "희영 〈레즈비언 인터뷰 ep.2〉 토크 콘텐츠 스틸 — 소파에 앉아 피자를 먹으며 이야기하는 세 사람을 담은 와이드 컷",
           caption: ""
         },
         {
           src: "assets/works/heeyoung-talk-4.jpg",
-          alt: "인플루언서 희영 유튜브 토크콘텐츠 스틸 — 피자를 든 채 이야기하는 게스트와 옆에서 듣는 두 사람",
+          alt: "희영 〈레즈비언 인터뷰 ep.2〉 토크 콘텐츠 스틸 — 회색 슬리브리스 차림의 희영이 테이블 위 병을 집어 드는 모습",
           caption: ""
         }
       ]
@@ -217,18 +217,39 @@
       sub: "2026.08 · BL 드라마 메이킹필름 · 스틸 3장",
       items: [
         {
-          src: "assets/works/ddol-bts-3.jpg",
-          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 야외 촬영지에서 짐벌 카메라를 든 촬영자 앞으로 서 있는 두 배우",
-          caption: ""
-        },
-        {
           src: "assets/works/ddol-bts-1.jpg",
-          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 연습실에서 웃고 있는 배우와 스태프 세 사람",
+          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 촬영장 식사 자리에서 배우들과 스태프가 둘러앉아 이야기하는 모습",
           caption: ""
         },
         {
           src: "assets/works/ddol-bts-2.jpg",
-          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 헬스장 세트에서 촬영 중인 두 배우와 뒤에서 지켜보는 스태프",
+          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 세트장에서 감독이 시네마 카메라 옆에서 이야기하는 모습",
+          caption: ""
+        },
+        {
+          src: "assets/works/ddol-bts-3.jpg",
+          alt: "김똘똘 BL 드라마 제작 비하인드 스틸 — 소파에 앉아 손을 잡고 있는 두 배우",
+          caption: ""
+        }
+      ]
+    },
+    sweetheart: {
+      label: "스윗하트서비스 팬미팅",
+      sub: "2025.08 · 미니팬미팅 · 스틸 3장",
+      items: [
+        {
+          src: "assets/works/sweetheart-fanmeeting-1.jpg",
+          alt: "스윗하트서비스 미니팬미팅 현장 — 무대 위에서 마이크를 든 네 배우가 나란히 서서 웃고 있는 모습",
+          caption: ""
+        },
+        {
+          src: "assets/works/sweetheart-fanmeeting-2.jpg",
+          alt: "스윗하트서비스 미니팬미팅 현장 — 진행자의 진행 아래 무대에서 팔씨름 게임을 벌이는 배우들",
+          caption: ""
+        },
+        {
+          src: "assets/works/sweetheart-fanmeeting-3.jpg",
+          alt: "스윗하트서비스 미니팬미팅 현장 — 스크린과 배너가 걸린 무대를 걸어가는 배우들과 객식",
           caption: ""
         }
       ]
@@ -337,13 +358,13 @@
       sub: "스틸 · 포스터 3장",
       items: [
         {
-          src: "assets/works/haema-still-1.jpg",
-          alt: "《해마》 스틸 — 밤 골목에 서 있는 교복 차림의 인물",
+          src: "assets/works/haema-still-2.jpg",
+          alt: "《해마》 스틸 — 푸른 조명 아래 랜턴이 켜진 옥상에 앉아 있는 교복 차림의 인물",
           caption: ""
         },
         {
-          src: "assets/works/haema-still-2.jpg",
-          alt: "《해마》 스틸 — 푸른 조명 아래 랜턴이 켜진 옥상",
+          src: "assets/works/haema-still-1.jpg",
+          alt: "《해마》 스틸 — 밤 골목에 서 있는 교복 차림의 인물",
           caption: ""
         },
         {
