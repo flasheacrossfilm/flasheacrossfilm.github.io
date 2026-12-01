@@ -253,17 +253,32 @@ img, svg { display: block; max-width: 100%; }
 .hero-ident { min-width: 0; }
 
 .avatar {
+  position: relative;
   flex: none;
+  display: block;
   width: 120px;
   height: 120px;
+  padding: 0;
   border-radius: 50%;
   overflow: hidden;
   border: 1px solid rgba(163, 188, 120, 0.35);
   background: var(--bg-raise);
+  cursor: pointer;
   box-shadow:
     0 0 0 5px rgba(163, 188, 120, 0.045),
     0 14px 34px rgba(0, 0, 0, 0.5);
+  transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease), border-color 0.3s var(--ease);
 }
+
+.avatar:hover {
+  transform: translateY(-2px) scale(1.02);
+  border-color: rgba(163, 188, 120, 0.6);
+  box-shadow:
+    0 0 0 7px rgba(163, 188, 120, 0.09),
+    0 18px 40px rgba(0, 0, 0, 0.58);
+}
+
+.avatar:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 50%; }
 
 .avatar img {
   width: 100%;
@@ -271,7 +286,27 @@ img, svg { display: block; max-width: 100%; }
   object-fit: cover;
   object-position: center;
   filter: contrast(1.03) brightness(1.03);
+  transition: transform 0.6s var(--ease);
 }
+
+.avatar:hover img, .avatar:focus-visible img { transform: scale(1.06); }
+
+/* hover hint that the portrait opens full size */
+.avatar::after {
+  content: "크게 보기";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 10.5px;
+  letter-spacing: 0.01em;
+  color: var(--fg);
+  background: rgba(9, 13, 8, 0.52);
+  opacity: 0;
+  transition: opacity 0.28s var(--ease);
+}
+
+.avatar:hover::after, .avatar:focus-visible::after { opacity: 1; }
 
 .hero-title {
   margin-top: 18px;
@@ -794,6 +829,13 @@ html.no-scroll body { overflow: hidden; }
   text-align: center;
   color: var(--dim);
 }
+
+/* single-image galleries (profile portrait) hide arrows and counter */
+.lightbox.is-single .lightbox-stage { grid-template-columns: minmax(0, 1fr); }
+.lightbox.is-single .lightbox-nav { display: none; }
+.lightbox.is-single .lightbox-count { display: none; }
+.lightbox.is-single .lightbox-caption:empty { display: none; }
+.lightbox.is-single .lightbox-img { max-height: min(74vh, 760px); }
 
 /* ── gear ────────────────────────────────────────────── */
 .gear-list { display: grid; gap: 16px; }

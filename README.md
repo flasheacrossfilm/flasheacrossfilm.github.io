@@ -13,6 +13,8 @@
 
 프로필 사진은 `assets/profile-yeojin.jpg`(640×640, 흑백 현장 사진)를 히어로 왼쪽의 원형 프레임(120px, 모바일 88px)에 넣었습니다.
 원형은 `styles.css` 의 `.avatar` 규칙(`border-radius: 50%`, `object-fit: cover`, 올리브 테두리)이 담당합니다.
+원형 프로필은 누를 수 있는 버튼(`.avatar`, `data-gallery="profile"`)으로 감싸 두어,
+누르면 같은 `#workLightbox` 가 원본 사진 한 장을 크게 보여 줍니다(좌우 화살표·장수 표시는 숨김).
 
 ## 로컬에서 보기
 
@@ -46,7 +48,9 @@
 《즐거운 나의》(`joyful-mine-1.jpg`~`5.jpg`, 메인 썸네일은 `joyful-mine-3.jpg` — 새벽 갯벌길),
 《우리의 이름》(`our-name-still-1.jpg`, `our-name-still-2.jpg`, `our-name-poster.jpg`),
 서사임당 라이브 커머스(`seosaimdang-1.jpg`~`3.jpg`, 메인 썸네일은 `seosaimdang-2.jpg`),
-스튜디오 포토(`studio-photo-1.jpg`~`3.jpg`)처럼 카드 썸네일을 누르면 라이트박스 갤러리가 열립니다.
+스튜디오 포토(`studio-photo-1.jpg`~`3.jpg`),
+동물 및 풍경(`nature-animal-1.jpg`~`3.jpg`, 메인 썸네일은 `nature-animal-1.jpg` — 수조의 흰동가리)처럼
+카드 썸네일을 누르면 라이트박스 갤러리가 열립니다.
 《우리의 이름》·서사임당 카드는 카드의 아무 곳이나 눌러도 갤러리가 열리고,
 카드 하단의 외부 링크(KMDb·예고편, 라이브·쇼츠)는 링크 주소로 새 창에서 열립니다.
 

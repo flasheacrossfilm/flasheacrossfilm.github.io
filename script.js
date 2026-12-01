@@ -322,6 +322,17 @@
         }
       ]
     },
+    profile: {
+      label: "김여진 · Kim Yeojin",
+      sub: "비디오그래피 · 포토",
+      items: [
+        {
+          src: "assets/profile-yeojin.jpg",
+          alt: "카메라 리그를 조작하며 촬영하는 김여진의 흑백 현장 사진",
+          caption: "프로필 · 현장에서"
+        }
+      ]
+    },
     studio: {
       label: "스튜디오 포토",
       sub: "2026.10 · 인물 화보 3장",
@@ -340,6 +351,27 @@
           src: "assets/works/studio-photo-1.jpg",
           alt: "스튜디오 인물 화보 — 옆으로 기울인 상반신",
           caption: "화보 3 · 기울인 포즈"
+        }
+      ]
+    },
+    nature: {
+      label: "동물 및 풍경",
+      sub: "2026.10 · 동물 · 풍경 3장",
+      items: [
+        {
+          src: "assets/works/nature-animal-1.jpg",
+          alt: "어두운 수조 속에서 헤엄치는 흰동가리 — 주황색 몸에 흰 줄무늬",
+          caption: "사진 1 · 수조의 흰동가리"
+        },
+        {
+          src: "assets/works/nature-animal-2.jpg",
+          alt: "가지에 달린 붉은 단풍잎과 뒤로 번지는 가을 나뭇가지 보케",
+          caption: "사진 2 · 붉은 단풍"
+        },
+        {
+          src: "assets/works/nature-animal-3.jpg",
+          alt: "수조 안을 가득 채운 주황빛 물고기 떼",
+          caption: "사진 3 · 물고기 떼"
         }
       ]
     },
@@ -390,6 +422,7 @@
       lbCount.textContent = index + 1 + " / " + active.items.length;
       if (lbTitle) lbTitle.textContent = active.label;
       if (lbSub) lbSub.textContent = active.sub;
+      lb.classList.toggle("is-single", active.items.length < 2);
     };
 
     var openGallery = function (key, trigger) {
@@ -419,7 +452,7 @@
     };
 
     var step = function (delta) {
-      if (!active) return;
+      if (!active || active.items.length < 2) return;
       var total = active.items.length;
       index = (index + delta + total) % total;
       render();
