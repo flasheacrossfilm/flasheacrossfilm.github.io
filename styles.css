@@ -507,8 +507,6 @@ img, svg { display: block; max-width: 100%; }
   color: var(--fg);
 }
 
-.work-insta { margin-top: 22px; }
-
 .work-card { display: flex; flex-direction: column; }
 
 .shot {
@@ -745,38 +743,6 @@ img, svg { display: block; max-width: 100%; }
 
 /* 정면 전신 컷 카드 — 16:10으로 잘라도 머리가 잘리지 않게 위쪽을 기준으로 */
 .work-card-studio .shot.shot-photo img { object-position: center top; }
-
-/* instagram wide card */
-.card-wide {
-  grid-column: 1 / -1;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 20px 22px;
-  background:
-    radial-gradient(120% 200% at 0% 0%, rgba(163, 188, 120, 0.07), transparent 60%),
-    var(--bg-card);
-}
-.ig-mark {
-  flex: none;
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  color: var(--fg);
-}
-.ig-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-.ig-title { font-size: 15px; font-weight: 600; letter-spacing: -0.02em; }
-.ig-desc { font-size: 13px; color: var(--muted); }
-.ig-arrow {
-  margin-left: auto;
-  font-size: 18px;
-  color: var(--muted);
-  transition: transform 0.25s var(--ease), color 0.25s var(--ease);
-}
-.card-wide:hover .ig-arrow { transform: translate(2px, -2px); color: var(--fg); }
 
 /* ── lightbox (《해마》 · 스튜디오 포토 gallery) ────────── */
 html.no-scroll,
@@ -1326,8 +1292,6 @@ html.no-scroll body { overflow: hidden; }
   .work-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .work-group + .work-group { margin-top: 34px; }
   .work-group .group-head { margin-bottom: 13px; font-size: 14px; }
-  .card-wide { flex-wrap: nowrap; }
-  .ig-desc { font-size: 12px; }
 
   .approach-grid { grid-template-columns: minmax(0, 1fr); }
   .approach { padding: 20px 20px 22px; }
