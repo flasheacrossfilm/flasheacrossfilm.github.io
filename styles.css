@@ -430,6 +430,9 @@ img, svg { display: block; max-width: 100%; }
 /* the strip appears only once the script can drive it */
 .works-tabs.is-ready { display: flex; }
 
+/* lower strip — 같은 탭을 인스타그램 카드 위에 한 번 더 두어 끝까지 내려온 뒤에도 묶음을 바꿀 수 있게 합니다 */
+.works-tabs.works-tabs-bottom { margin: 36px 0 0; }
+
 .works-tab {
   display: inline-flex;
   align-items: center;
@@ -1318,6 +1321,7 @@ html.no-scroll body { overflow: hidden; }
   .works-tabs.is-ready::-webkit-scrollbar { display: none; }
   .works-tab { gap: 6px; padding: 8px 12px 9px; font-size: 12.5px; }
   .works-tab .tab-n { padding: 1px 4px 2px; font-size: 10px; }
+  .works-tabs.works-tabs-bottom { margin-top: 26px; }
 
   .work-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .work-group + .work-group { margin-top: 34px; }

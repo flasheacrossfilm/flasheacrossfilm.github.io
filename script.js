@@ -92,13 +92,26 @@
     revealEls.forEach(function (el) { el.classList.add("is-in"); });
   }
 
-  /* ── 작업물 카테고리 탭 ─────────────────────────────── */
-  var worksTabs = doc.querySelector(".works-tabs");
+  /* ── 작업물 카테고리 탭 (위·아래 두 줄) ──────────────── */
+  var worksTabs = doc.querySelector("#works .works-tabs");
   if (worksTabs) {
-    var tabs = Array.prototype.slice.call(worksTabs.querySelectorAll("[role='tab']"));
-    var panels = tabs.map(function (tab) {
+    // the same three categories sit above the panels and again just above the Instagram card
+    var strips = Array.prototype.slice.call(doc.querySelectorAll("#works .works-tabs"));
+    var tabsOf = function (strip) {
+      return Array.prototype.slice.call(strip.querySelectorAll("[role='tab']"));
+    };
+    var panels = tabsOf(worksTabs).map(function (tab) {
       return doc.getElementById(tab.getAttribute("aria-controls"));
     });
+    // every button points at its panel, so both strips share one index space
+    var indexOfTab = function (tab) {
+      return panels.indexOf(doc.getElementById(tab.getAttribute("aria-controls")));
+    };
+    var tabFor = function (strip, index) {
+      return (
+        tabsOf(strip).filter(function (tab) { return indexOfTab(tab) === index; })[0] || null
+      );
+    };
 
     // cards inside a panel that was hidden never met the observer, so show them on entry
     var revealPanel = function (panel) {
@@ -110,17 +123,32 @@
       });
     };
 
+    // keep the active button visible when a strip scrolls sideways on a phone
+    var centerTab = function (tab) {
+      var strip = tab.parentElement;
+      if (!strip || strip.scrollWidth <= strip.clientWidth) return;
+      if (typeof strip.scrollTo !== "function") return;
+      var left = tab.offsetLeft - strip.clientWidth / 2 + tab.offsetWidth / 2;
+      strip.scrollTo({ left: Math.max(0, left), behavior: reduceMotion ? "auto" : "smooth" });
+    };
+
     var activateTab = function (index, options) {
       options = options || {};
-      var chosen = index >= 0 && index < tabs.length ? index : 0;
+      var chosen = index >= 0 && index < panels.length ? index : 0;
 
-      tabs.forEach(function (tab, i) {
-        var on = i === chosen;
-        tab.setAttribute("aria-selected", on ? "true" : "false");
-        tab.tabIndex = on ? 0 : -1;
+      strips.forEach(function (strip) {
+        var active = tabFor(strip, chosen);
+        tabsOf(strip).forEach(function (tab) {
+          var on = tab === active;
+          tab.setAttribute("aria-selected", on ? "true" : "false");
+          tab.tabIndex = on ? 0 : -1;
+        });
+        if (active) centerTab(active);
+      });
 
-        var panel = panels[i];
+      panels.forEach(function (panel, i) {
         if (!panel) return;
+        var on = i === chosen;
         panel.hidden = !on;
         panel.classList.remove("is-active");
         if (on) {
@@ -129,12 +157,15 @@
         }
       });
 
-      if (options.focus && tabs[chosen]) tabs[chosen].focus();
+      if (options.focus && options.focusStrip) {
+        var toFocus = tabFor(options.focusStrip, chosen);
+        if (toFocus) toFocus.focus();
+      }
       if (options.reveal) revealPanel(panels[chosen]);
     };
 
     // hidden panels stay in the markup so the no-script page still lists every group
-    worksTabs.classList.add("is-ready");
+    strips.forEach(function (strip) { strip.classList.add("is-ready"); });
 
     var hashId = String(location.hash || "").replace(/^#/, "");
     var startIndex = 0;
@@ -157,28 +188,59 @@
       });
     }
 
-    tabs.forEach(function (tab, i) {
-      tab.addEventListener("click", function () {
-        activateTab(i, { reveal: true });
-      });
-    });
-
-    worksTabs.addEventListener("keydown", function (event) {
-      var current = tabs.indexOf(event.target);
-      if (current < 0) return;
-      var next = -1;
-      if (event.key === "ArrowRight" || event.key === "ArrowDown") {
-        next = (current + 1) % tabs.length;
-      } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
-        next = (current - 1 + tabs.length) % tabs.length;
-      } else if (event.key === "Home") {
-        next = 0;
-      } else if (event.key === "End") {
-        next = tabs.length - 1;
+    // the lower strip sits at the end of a long list, so switching from it scrolls back
+    // to the first card of the chosen group instead of leaving the reader at the bottom
+    var scrollToStrip = function (focusTab) {
+      var headH = header ? header.offsetHeight : 64;
+      var top = worksTabs.getBoundingClientRect().top + window.pageYOffset - headH - 20;
+      top = Math.max(0, top);
+      try {
+        window.scrollTo({ top: top, behavior: reduceMotion ? "auto" : "smooth" });
+      } catch (err) {
+        window.scrollTo(0, top);
       }
-      if (next < 0) return;
-      event.preventDefault();
-      activateTab(next, { focus: true, reveal: true });
+      if (!focusTab) return;
+      try {
+        focusTab.focus({ preventScroll: true });
+      } catch (err) {
+        focusTab.focus();
+      }
+    };
+
+    strips.forEach(function (strip, stripIndex) {
+      var stripTabs = tabsOf(strip);
+      var fromBottom = stripIndex > 0;
+
+      stripTabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          activateTab(indexOfTab(tab), { reveal: true });
+          if (fromBottom) scrollToStrip();
+        });
+      });
+
+      strip.addEventListener("keydown", function (event) {
+        var current = stripTabs.indexOf(event.target);
+        if (current < 0) return;
+        var next = -1;
+        if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+          next = (current + 1) % stripTabs.length;
+        } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+          next = (current - 1 + stripTabs.length) % stripTabs.length;
+        } else if (event.key === "Home") {
+          next = 0;
+        } else if (event.key === "End") {
+          next = stripTabs.length - 1;
+        }
+        if (next < 0) return;
+        event.preventDefault();
+        if (fromBottom) {
+          // move focus up with the page so the reader lands on the strip they can see
+          activateTab(indexOfTab(stripTabs[next]), { reveal: true });
+          scrollToStrip(tabFor(worksTabs, indexOfTab(stripTabs[next])));
+        } else {
+          activateTab(indexOfTab(stripTabs[next]), { focus: true, focusStrip: strip, reveal: true });
+        }
+      });
     });
 
     // #works-film / #works-video / #works-photo can be linked directly
