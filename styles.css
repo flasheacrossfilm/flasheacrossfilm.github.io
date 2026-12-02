@@ -1321,7 +1321,7 @@ html.no-scroll body { overflow: hidden; }
   .works-tabs.is-ready::-webkit-scrollbar { display: none; }
   .works-tab { gap: 6px; padding: 8px 12px 9px; font-size: 12.5px; }
   .works-tab .tab-n { padding: 1px 4px 2px; font-size: 10px; }
-  .works-tabs.works-tabs-bottom { margin-top: 26px; }
+  .works-tabs.works-tabs-bottom { margin-top: 26px; margin-bottom: 0; }
 
   .work-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .work-group + .work-group { margin-top: 34px; }
