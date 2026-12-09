@@ -329,8 +329,13 @@
   var galleries = {
     seosaimdang: {
       label: "서사임당 라이브 커머스",
-      sub: "2026.08 — 현재 · 라이브 커머스 · 쇼츠 · 스틸 3장",
+      sub: "2026.08 — 현재 · 라이브 커머스 · 쇼츠 · 스틸 4장",
       items: [
+        {
+          src: "assets/works/seosaimdang-4.jpg",
+          alt: "서사임당 라이브 커머스 현장 — 크리스마스 트리와 Team Brains 로고 아래 테이블에 우리아이 한글·영어 전집을 펼쳐 두고 방송을 진행하는 호스트",
+          caption: ""
+        },
         {
           src: "assets/works/seosaimdang-2.jpg",
           alt: "서사임당 라이브 커머스 현장 — TeamBrains 로고 아래 테이블에 영어 전집을 펼쳐 두고 방송을 진행하는 호스트",
