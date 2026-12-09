@@ -50,7 +50,7 @@
 《해마》(`haema-still-1.jpg`, `haema-still-2.jpg`, `haema-poster.jpg`),
 《즐거운 나의》(`joyful-mine-1.jpg`~`5.jpg`, 메인 썸네일은 `joyful-mine-3.jpg` — 새벽 갯벌길),
 《우리의 이름》(`our-name-still-1.jpg`, `our-name-still-2.jpg`, `our-name-poster.jpg`),
-서사임당 라이브 커머스(`seosaimdang-1.jpg`~`3.jpg`, 메인 썸네일은 `seosaimdang-2.jpg`),
+서사임당 라이브 커머스(`seosaimdang-1.jpg`~`4.jpg`, 메인 썸네일은 `seosaimdang-4.jpg` — 크리스마스 라이브 현장컷),
 희영 인터뷰 토크 콘텐츠(`heeyoung-talk-3.jpg`, `heeyoung-talk-4.jpg`, 메인 썸네일은 `heeyoung-talk-3.jpg` — 세 사람이 소파에 앉아 손을 흔드는 와이드 컷, 두 번째는 희영 미디엄 컷),
 김똘똘 BL 드라마 제작 비하인드(`ddol-bts-1.jpg`~`3.jpg`, 메인 썸네일은 `ddol-bts-1.jpg` — 헬스장 촬영 현장),
 벨망×아이키 팝업&팬밋업 현장 스케치(`bellman-aiki-1.jpg`~`4.jpg`, 메인 썸네일은 `bellman-aiki-1.jpg` — 팝업 공간의 두 사람),
@@ -70,8 +70,8 @@
 
 `styles.css` 의 `.shot img` 규칙이 카드 비율(16:10)에 맞춰 잘라 보여 주고,
 세로 사진은 `.shot-photo.is-portrait` 로 얼굴이 잘리지 않게 `object-position` 을 조정합니다.
-9:16 세로 현장컷을 쓰는 서사임당 카드는 `.work-card-seosaimdang` 규칙에서 `center 18%` 로 잡아
-호스트 얼굴과 TeamBrains 로고가 16:10 썸네일 안에 함께 남습니다.
+9:16 세로 현장컷을 쓰는 서사임당 카드는 `.work-card-seosaimdang` 규칙에서 `center 15%` 로 잡아
+호스트 얼굴과 Team Brains 로고가 16:10 썸네일 안에 함께 남습니다.
 벨망×아이키 카드도 9:16 세로 릴스에서 발췌한 스틸이라 `.work-card-bellman` 규칙에서 `center 30%` 로 잡아
 두 사람의 얼굴이 16:10 썸네일 안에 들어오게 했습니다.
 희영 토크콘텐츠 카드는 유튜브 16:9 원본에서 발췌해 16:10으로 중앙 크롭합니다.
